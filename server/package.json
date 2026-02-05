@@ -1,0 +1,24 @@
+{
+  "name": "antigravity-server",
+  "version": "1.0.0",
+  "description": "Backend for AntiGravity - Skill Orbit",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "echo 'No build step for Node backend'"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "date-fns": "^3.3.1",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

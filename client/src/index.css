@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    @apply bg-gray-100 text-gray-900;
+    --accent-rgb: 204 255 0;
+    /* Default Lime #CCFF00 */
+  }
+
+  :root.dark {
+    @apply bg-space-black text-text-primary;
+  }
+
+  body {
+    @apply font-sans antialiased overflow-hidden bg-transparent;
+  }
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2C2C2C;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
